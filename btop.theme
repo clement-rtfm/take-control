@@ -1,0 +1,70 @@
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#090711"
+
+# Main text color
+theme[main_fg]="#d8e7f6"
+
+# Title color for boxes
+theme[title]="#8e84e1"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#519DC8"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#6f6499"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#d8e7f6"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6f6499"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#8e84e1"
+
+# Box outline and divider line color
+theme[cpu_box]="#66CFF7"
+theme[mem_box]="#66CFF7"
+theme[net_box]="#66CFF7"
+theme[proc_box]="#66CFF7"
+theme[div_line]="#6f6499"
+
+# Gradient for all meters and graphs
+theme[temp_start]="#519DC8"
+theme[temp_mid]="#827ed8"
+theme[temp_end]="#66CFF7"
+
+
+theme[cpu_start]="#519DC8"
+theme[cpu_mid]="#827ed8"
+theme[cpu_end]="#66CFF7"
+
+
+theme[free_start]="#827ed8"
+theme[free_mid]="#52b1f4"
+theme[free_end]="#52b1f4"
+
+
+theme[cached_start]="#52b1f4"
+theme[cached_mid]="#52b1f4"
+theme[cached_end]="#52b1f4"
+
+
+theme[available_start]="#519DC8"
+theme[available_mid]="#519DC8"
+theme[available_end]="#519DC8"
+
+
+theme[used_start]="#66CFF7"
+theme[used_mid]="#66CFF7"
+theme[used_end]="#66CFF7"
+
+
+theme[download_start]="#52b1f4"
+theme[download_mid]="#519DC8"
+theme[download_end]="#827ed8"
+
+
+theme[upload_start]="#52b1f4"
+theme[upload_mid]="#519DC8"
+theme[upload_end]="#827ed8"
